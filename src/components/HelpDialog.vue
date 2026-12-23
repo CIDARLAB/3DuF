@@ -75,9 +75,9 @@ export default {
                     label: "v1.0",
                     previousVersion: null,
                     developers: "Aaron Heuckroth, Joshua Lippai and Radhakrishna Sanka",
-                    branch: "main",
-                    branchUrl: "https://github.com/CIDARLAB/3DuF/tree/main",
-                    paperTitle: "Scientific Reports (2019): \"3DuF: A Design Environment for Digital Microfluidic Biochips\"",
+                    branch: "master",
+                    branchUrl: "https://github.com/CIDARLAB/3DuF/tree/master",
+                    paperTitle: "Scientific Reports (2019): \"3DμF - Interactive Design Environment for Continuous Flow Microfluidic Devices\"",
                     paperUrl: "https://www.nature.com/articles/s41598-019-45623-z",
                     changes: []
                 },

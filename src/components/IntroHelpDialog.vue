@@ -15,6 +15,19 @@
                     <a class="body-text" :href="selectedVersion.publicationUrl" target="_blank" rel="noopener noreferrer">{{ selectedVersion.publicationUrl }}</a>
                 </div>
 
+                <div v-if="selectedVersion.readmeUrl">
+                    <div class="subsection-title">README:</div>
+                    <a class="body-text" :href="selectedVersion.readmeUrl" target="_blank" rel="noopener noreferrer">{{ selectedVersion.readmeUrl }}</a>
+                </div>
+
+                <div v-if="selectedVersion.videoNote">
+                    <div class="section-title">Videos</div>
+                    <p class="body-text">
+                        {{ selectedVersion.videoNote }}
+                        <a href="#" @click.prevent="page = 1">Go to the V1.0 tutorial videos</a>.
+                    </p>
+                </div>
+
                 <div v-if="selectedVersion.showVideos">
                     <div class="section-title">Videos</div>
 
@@ -171,6 +184,7 @@ export default {
             versions: [
                 {
                     label: "V1.0",
+                    readmeUrl: "https://github.com/CIDARLAB/3DuF/blob/Neptune_Render/doc/versions/README_v1.0.md",
                     previousVersion: null,
                     developers: "Aaron Heuckroth, Joshua Lippai and Radhakrishna Sanka",
                     publicationTitle:
@@ -184,6 +198,7 @@ export default {
                 },
                 {
                     label: "V1.1",
+                    readmeUrl: "https://github.com/CIDARLAB/3DuF/blob/Neptune_Render/doc/versions/README_v1.1.md",
                     previousVersion: "V1.0",
                     developers: "Yangruirui Zhou, Eric Xie and Radhakrishna Sanka",
                     showVideos: false,
@@ -207,9 +222,11 @@ export default {
                 },
                 {
                     label: "V1.2",
+                    readmeUrl: "https://github.com/CIDARLAB/3DuF/blob/Neptune_Render/README.md",
                     previousVersion: "V1.1",
                     developers: "Yangruirui Zhou",
-                    showVideos: true,
+                    showVideos: false,
+                    videoNote: "Tutorial videos for V1.2 have not been recorded yet. The V1.0 videos still cover the basic workflow.",
                     showUsage: true,
                     showDesignsFromLiterature: true,
                     guiDifferences: [
@@ -245,9 +262,6 @@ export default {
                         "When a design loads, channel tips that stopped on a YTREE AABB rim are moved onto the stadium-cap centers so rounded connections fully cover the openings.",
                         "When drawing a channel, click the port you want: the closest port wins when it is clearly nearer than its neighbour, so tightly spaced YTREE leaves are easy to pick."
                     ],
-                    // Placeholder: v1.2 videos are not ready yet, so reuse existing tutorials.
-                    introductionVideoUrl: "https://www.youtube.com/embed/05nU8eQ73U8",
-                    longTutorialVideoUrl: "https://www.youtube.com/embed/YOrnnZjma28"
                 }
             ]
         };

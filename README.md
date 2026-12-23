@@ -16,6 +16,16 @@ The design of microfluidic Lab on a Chip (LoC) systems is an onerous task requir
 
 [https://doi.org/10.1038/s41598-019-45623-z](https://doi.org/10.1038/s41598-019-45623-z)
 
+## Version History
+
+| Version | Branch | Developers | README |
+| --- | --- | --- | --- |
+| **v1.2 (current)** | [`Neptune_Render`](https://github.com/CIDARLAB/3DuF/tree/Neptune_Render) | Yangruirui Zhou | This file |
+| v1.1 | [`webpack-build-2`](https://github.com/CIDARLAB/3DuF/tree/webpack-build-2) | Yangruirui Zhou, Eric Xie, Radhakrishna Sanka | [README_v1.1.md](doc/versions/README_v1.1.md) |
+| v1.0 | [`master`](https://github.com/CIDARLAB/3DuF/tree/master) | Aaron Heuckroth, Joshua Lippai, Radhakrishna Sanka | [README_v1.0.md](doc/versions/README_v1.0.md) |
+
+Tutorial videos have not been recorded for v1.2 yet; the v1.0 [introduction](https://www.youtube.com/watch?v=05nU8eQ73U8) and [long tutorial](https://www.youtube.com/watch?v=YOrnnZjma28) videos still cover the basic workflow.
+
 ## Recent Updates (`Neptune_Render` / v1.2)
 
 Summary of the 2026 maintenance work on this branch:
